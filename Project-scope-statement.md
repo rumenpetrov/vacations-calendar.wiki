@@ -1,5 +1,3 @@
-# Project scope statement
-
 ## Project justification
 TODO
 
