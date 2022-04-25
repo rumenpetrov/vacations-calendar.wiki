@@ -1,5 +1,10 @@
 ## Project justification
-I need this web application because I want to have a simple, easy to use, modern looking tool which helps me to, quickly, plan my annual leave days.
+I need this web application because I want to:
+* Have a simple, easy to use, modern looking tool which helps me to, quickly, plan my annual leave days
+* Learn more about project planning/management
+* Try GitHub PM capabilities and new features
+* Practice working with web components
+* Lean more about CI/CD
 
 ## Product scope
 Deliver web application based on [Web components](https://developer.mozilla.org/en-US/docs/Web/Web_Components) and [Static Site Generation(SSG)](https://stenciljs.com/docs/static-site-generation) using [Stencil](https://stenciljs.com/), because these technologies will get more widely adopted with time and they will future-proof the application. It will contain "Home" page with relevant information for quick access and "This year" page showing a full year of holidays including a preview of the next year.
