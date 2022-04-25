@@ -6,6 +6,11 @@
 ## Product requirements
 #### Non-functional requirements
 * Google Page speed insights performance score within 90-100(Green) for mobile and desktop
+* [Web components](https://developer.mozilla.org/en-US/docs/Web/Web_Components) are used to develop the UI
+* [Static Site Generation(SSG)](https://stenciljs.com/docs/static-site-generation) using Stencil will build the application
+* Code quality tools are configured
+* CI - Automated quality tools runs before merging to main code-base
+* CD - Automated build and deploy process
 
 #### Functional requirements - stories
 * The application must show header containing logo and navigation to every page
