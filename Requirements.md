@@ -1,5 +1,5 @@
 ## Non-functional requirements
-* First page load is within 1s
+* Initial page load is within 1s
 
 ## Functional requirements
 * Show header containing logo and navigation to every page
